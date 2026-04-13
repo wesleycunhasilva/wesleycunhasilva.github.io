@@ -37,17 +37,17 @@ const meusProjetos = [
     {
         titulo: "Projeto 01 - E-commerce",
         descricao: "Uma loja virtual feita com HTML, CSS e JavaScript.",
-        link: "https://github.com/WesleyReload"
+        link: "https://github.com/wesleycunhasilva"
     },
     {
         titulo: "Projeto 02 - Portfólio",
         descricao: "Meu portfólio de apresentação feito com tecnologias modernas.",
-        link: "https://github.com/WesleyReload"
+        link: "https://github.com/wesleycunhasilva"
     },
     {
         titulo: "Projeto 03 - Registro de Ponto",
         descricao: "Sistema web para registrar o ponto dos funcionários das empresas.",
-        link: "https://github.com/WesleyReload"
+        link: "https://github.com/wesleycunhasilva"
     }
 ];
 
